@@ -6,7 +6,7 @@ The stack deploys API Gateway, DynamoDB, and Node.js and Python Lambda functions
 
 ## Prerequisites
 
-- Node.js 24 LTS and npm.
+- Node.js 26 LTS and npm.
 - An AWS account and the [AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html) with [configured credentials](https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-quickstart.html).
 - Docker running, for example [Docker Desktop](https://www.docker.com/products/docker-desktop/), to build the Python Lambda image.
 
@@ -15,7 +15,7 @@ The stack deploys API Gateway, DynamoDB, and Node.js and Python Lambda functions
 ```bash
 git clone https://github.com/deeheber/aws-cdk-ci-cd-demo.git
 cd aws-cdk-ci-cd-demo
-nvm use # If you use nvm; otherwise select Node.js 24 with your version manager.
+nvm use # If you use nvm; otherwise select Node.js 26 with your version manager.
 npm ci
 npm run build
 npm test

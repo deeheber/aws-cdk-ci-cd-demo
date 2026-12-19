@@ -19,27 +19,27 @@
     "watch": "tsc --noEmit -w"
   },
   "dependencies": {
-    "@aws-sdk/client-dynamodb": "^3.1156.0",
-    "@aws-sdk/lib-dynamodb": "^3.1156.0",
-    "aws-cdk-lib": "2.274.0",
+    "@aws-sdk/client-dynamodb": "^3.1194.0",
+    "@aws-sdk/lib-dynamodb": "^3.1194.0",
+    "aws-cdk-lib": "2.279.0",
     "constructs": "^10.8.1"
   },
   "devDependencies": {
-    "@types/aws-lambda": "^8.10.164",
-    "@types/node": "24.19.2",
-    "aws-cdk": "^2.1146.1",
+    "@types/aws-lambda": "^8.10.165",
+    "@types/node": "26.6.12",
+    "aws-cdk": "^2.1151.0",
     "esbuild": "^0.28.2",
-    "oxfmt": "^0.74.0",
-    "oxlint": "^1.89.0",
-    "tsx": "^4.23.15",
-    "typescript": "~7.0.2",
-    "vite": "^8.3.5",
-    "vitest": "^5.0.5"
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
+    "tsx": "^4.23.16",
+    "typescript": "~7.1.2",
+    "vite": "^8.4.4",
+    "vitest": "^5.1.2"
   },
   "engines": {
-    "node": ">=24 <25"
+    "node": ">=26 <27"
   },
-  "packageManager": "npm@11.21.1",
+  "packageManager": "npm@11.21.3",
   "allowScripts": {
     "esbuild": true,
     "fsevents": true
