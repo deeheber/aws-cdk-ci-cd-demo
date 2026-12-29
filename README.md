@@ -1,6 +1,6 @@
 # AWS CI/CD Demo
 
-A minimal AWS CDK for TypeScript and GitHub Actions demo, as shown on [The Zacks' Show Talking AWS](https://www.youtube.com/watch?v=Q7I4YqwpX5M0).
+A minimal AWS CDK for TypeScript and GitHub Actions demo, as shown on [The Zacs' Show Talking AWS](https://www.youtube.com/watch?v=Q7I4YqwpX5M).
 
 The stack deploys API Gateway, DynamoDB, and Node.js and Python Lambda functions to create and list items. Both API routes require an API key. [API keys support usage plans; they aren't user authentication](https://docs.aws.amazon.com/apigateway/latest/developerguide/api-gateway-api-usage-plans.html).
 
